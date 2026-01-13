@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+env/
+build/
+dist/
+
+# Django
+db.sqlite3
+media/
+staticfiles/
+.env
+
+# Poetry
+.python-version
+
+# VS Code
+.vscode/
